@@ -16,9 +16,9 @@ Starting seed capital: **$150,000**. Model: DTC-only, no wholesale, no founder s
 | VX-01 3D-Patterned Shell | $480 | $132 | $348 | 72.5% | 350 |
 | VX-02 Softshell Mid-Layer | $240 | $72 | $168 | 70.0% | 250 |
 | VX-03 Approach Pant | $190 | $57 | $133 | 70.0% | 250 |
-| **Blended (initial run)** | **$324** | **$92** | **$232** | **71.5%** | **850** |
+| **Blended (initial run)** | **$324.12** | **$92.29** | **$231.82** | **71.5%** | **850** |
 
-Blended DTC gross margin is **71.5%** — inside the 65–75% target band for premium DTC technical apparel. Landed COGS includes FOB from the Module 2 matrix, air/sea freight and import duty.
+Blended DTC gross margin is **71.5%** — inside the 65–75% target band for premium DTC technical apparel. Landed COGS includes FOB from the Module 2 matrix, air/sea freight and import duty. Quarterly revenue and COGS in Part C are computed per SKU from the rounded quarterly unit counts, so units × blended MSRP reproduces a quarter's revenue only approximately.
 
 ## PART B — STARTUP CAPITAL ALLOCATION
 
@@ -30,6 +30,8 @@ Blended DTC gross margin is **71.5%** — inside the 65–75% target band for pr
 | Paid Acquisition / PR / Legal — Trademarks | $20,000 | 13.3% |
 | Operating Buffer / Contingency | $13,550 | 9.0% |
 | **Total** | **$150,000** | **100.0%** |
+
+*Shares rounded to one decimal place; the rounded shares sum to 99.9%.*
 
 ## PART C — Q1–Q4 P&L
 
@@ -43,4 +45,4 @@ Blended DTC gross margin is **71.5%** — inside the 65–75% target band for pr
 
 - **Blended MER (full year):** 8.1x gross revenue per marketing dollar — blended across waitlist, organic and paid demand; paid-only ROAS will be lower. **Blended CAC:** $40 per unit acquired.
 - **Cash reconciliation:** ending cash $404,277 = initial inventory $78,450 + unspent buffer $13,550 + full-year net profit $312,277. Every seed dollar is accounted for: the $150,000 was allocated in Part B, reorders are bought from revenue as inventory draws down, and the buffer stays inside ending cash unless a miss forces its release.
-- **Assumptions:** sell-through at the quarterly unit plan with zero ending inventory; no wholesale discounting; no returns reserve beyond the buffer; marketing is performance spend on top of the pre-launch paid/PR/legal line in Part B; operations covers 3PL, storefront software and payment fees. If Q4 lands at 60% of plan instead of 80%, revenue falls by about $44,080 and net profit by the same amount after COGS.
+- **Assumptions:** sell-through at the quarterly unit plan with zero ending inventory; no wholesale discounting; no returns reserve beyond the buffer; marketing is performance spend on top of the pre-launch paid/PR/legal line in Part B; operations covers 3PL, storefront software and payment fees. If Q4 lands at 60% of plan instead of 80%, revenue falls by about $55,100 and net profit by about $39,410 (the gross profit on the unsold units).
