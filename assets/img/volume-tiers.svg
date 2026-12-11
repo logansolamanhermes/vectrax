@@ -1,28 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
 <rect width="1600" height="700" fill="#222222"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#CCFF00">FIG 05.1 — COLOR &amp; BRAND VOLUME · THREE TIERS</text>
-<text x="64" y="138" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="1.5" fill="#D6C7B2" text-anchor="start" font-weight="400">LOW</text>
-<text x="64" y="168" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#B0A58C" text-anchor="start" font-weight="400">90% PHOTOGRAPHY / 10% CHARCOAL</text>
-<text x="1536" y="138" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#B0A58C" text-anchor="end" font-weight="400">LOOKBOOK</text>
-<rect x="64" y="182" width="1325" height="72" fill="#8F8B80" stroke="none" stroke-width="1"/>
-<rect x="1389" y="182" width="147" height="72" fill="#222222" stroke="#D6C7B2" stroke-width="1"/>
-<text x="76" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#D6C7B2" text-anchor="start" font-weight="400">90%</text>
-<text x="1400.8" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#FFFFFF" text-anchor="start" font-weight="400">10%</text>
-<text x="64" y="338" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="1.5" fill="#D6C7B2" text-anchor="start" font-weight="400">MEDIUM</text>
-<text x="64" y="368" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#B0A58C" text-anchor="start" font-weight="400">60% SANDSTONE / 30% CHARCOAL / 10% ELECTRIC LIME</text>
-<text x="1536" y="338" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#B0A58C" text-anchor="end" font-weight="400">COMMERCE</text>
-<rect x="64" y="382" width="883" height="72" fill="#D6C7B2" stroke="none" stroke-width="1"/>
-<rect x="947" y="382" width="442" height="72" fill="#222222" stroke="#D6C7B2" stroke-width="1"/>
-<rect x="1389" y="382" width="147" height="72" fill="#CCFF00" stroke="none" stroke-width="1"/>
-<text x="76" y="428" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#D6C7B2" text-anchor="start" font-weight="400">60%</text>
-<text x="959.1999999999999" y="428" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#FFFFFF" text-anchor="start" font-weight="400">30%</text>
-<text x="1400.8" y="428" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#D6C7B2" text-anchor="start" font-weight="400">10%</text>
-<text x="64" y="538" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="1.5" fill="#D6C7B2" text-anchor="start" font-weight="400">HIGH</text>
-<text x="64" y="568" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#B0A58C" text-anchor="start" font-weight="400">80% ELECTRIC LIME / 20% CHARCOAL</text>
-<text x="1536" y="538" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#B0A58C" text-anchor="end" font-weight="400">ALERT</text>
-<rect x="64" y="582" width="1178" height="72" fill="#CCFF00" stroke="none" stroke-width="1"/>
-<rect x="1242" y="582" width="294" height="72" fill="#222222" stroke="#D6C7B2" stroke-width="1"/>
-<text x="76" y="628" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#D6C7B2" text-anchor="start" font-weight="400">80%</text>
-<text x="1253.6000000000001" y="628" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#FFFFFF" text-anchor="start" font-weight="400">20%</text>
-<text x="64" y="680" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#B0A58C" text-anchor="start" font-weight="400">VOLUME ESCALATES, IT DOES NOT BLEND — A HIGH-VOLUME ALERT BECOMES AN ACCENT PAGE</text>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#CCFF00" font-weight="700">FIG 05.1 — COLOR &amp; BRAND VOLUME · THREE TIERS</text>
+<text x="64" y="138" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="1.5" fill="#F2EDE3" font-weight="400">LOW</text>
+<text x="64" y="168" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#C9BDA6">90% PHOTOGRAPHY / 10% CHARCOAL</text>
+<text x="1536" y="138" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#C9BDA6" text-anchor="end">LOOKBOOK</text>
+<polygon points="82,182 1389,182 1371,254 64,254" fill="#8F8B80"/>
+<text x="88" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#F2EDE3">90%</text>
+<polygon points="1407,182 1536,182 1518,254 1389,254" fill="#222222"/>
+<text x="1413" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#222222">10%</text>
+<text x="64" y="338" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="1.5" fill="#F2EDE3" font-weight="400">MEDIUM</text>
+<text x="64" y="368" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#C9BDA6">60% SANDSTONE / 30% CHARCOAL / 10% ELECTRIC LIME</text>
+<text x="1536" y="338" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#C9BDA6" text-anchor="end">COMMERCE</text>
+<polygon points="82,382 947,382 929,454 64,454" fill="#D6C7B2"/>
+<text x="88" y="428" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#F2EDE3">60%</text>
+<polygon points="965,382 1389,382 1371,454 947,454" fill="#222222"/>
+<text x="971" y="428" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#222222">30%</text>
+<polygon points="1407,382 1536,382 1518,454 1389,454" fill="#CCFF00"/>
+<text x="1413" y="428" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#F2EDE3">10%</text>
+<text x="64" y="538" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="1.5" fill="#F2EDE3" font-weight="400">HIGH</text>
+<text x="64" y="568" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#C9BDA6">80% ELECTRIC LIME / 20% CHARCOAL</text>
+<text x="1536" y="538" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#C9BDA6" text-anchor="end">ALERT</text>
+<polygon points="82,582 1242,582 1224,654 64,654" fill="#CCFF00"/>
+<text x="88" y="628" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#F2EDE3">80%</text>
+<polygon points="1260,582 1536,582 1518,654 1242,654" fill="#222222"/>
+<text x="1266" y="628" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#222222">20%</text>
+<text x="64" y="680" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C9BDA6">VOLUME ESCALATES, IT DOES NOT BLEND — A HIGH-VOLUME ALERT BECOMES AN ACCENT PAGE</text>
+<polygon points="0,700 0,686 16,700 32,686 48,700 64,686 80,700 96,686 112,700 128,686 144,700 160,686 176,700 192,686 208,700 224,686 240,700 256,686 272,700 288,686 304,700 320,686 336,700 352,686 368,700 384,686 400,700 416,686 432,700 448,686 464,700 480,686 496,700 512,686 528,700 544,686 560,700 576,686 592,700 608,686 624,700 640,686 656,700 672,686 688,700 704,686 720,700 736,686 752,700 768,686 784,700 800,686 816,700 832,686 848,700 864,686 880,700 896,686 912,700 928,686 944,700 960,686 976,700 992,686 1008,700 1024,686 1040,700 1056,686 1072,700 1088,686 1104,700 1120,686 1136,700 1152,686 1168,700 1184,686 1200,700 1216,686 1232,700 1248,686 1264,700 1280,686 1296,700 1312,686 1328,700 1344,686 1360,700 1376,686 1392,700 1408,686 1424,700 1440,686 1456,700 1472,686 1488,700 1504,686 1520,700 1536,686 1552,700 1568,686 1584,700 1600,686 1600,700" fill="#CCFF00" opacity="0.9"/><polygon points="1450,28 1482,28 1504,44 1482,60 1450,60 1472,44" fill="#CCFF00"/>
 </svg>

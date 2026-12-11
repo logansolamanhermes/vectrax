@@ -1,6 +1,6 @@
 ---
 title: Overview & Contents
-updated: Source of record · v1.0
+updated: Source of record · v2.0
 file: index.md
 ---
 # OVERVIEW & CONTENTS
@@ -85,6 +85,7 @@ Module 1 is the identity itself — the ten sections above are the Brand Identit
 - **Module 4 (§12)** — Go-To-Market Execution Roadmap: a 90-day checklist from tech packs to the Q1 drop.
 
 ## CHANGE LOG
+- **v2.0** — Deep-skin retrofit (chevron diagonal): diagonal masthead edge and diagonal navigation bar with skewed links, chevron section dividers and figure frames, TOC as a right rail of chevron items, chevron pager, all 11 SVG diagrams re-drawn in a diagonal style. Content and Module 3 figures unchanged. Studio-reject photograph re-made so the garment matches the field shot.
 
 - **v1.0** — System published. Ten sections, fourteen reserved artworks, zero vector files received.
 - **v1.3** — Artwork Register now embeds the real image for every artwork: each register row shows a linked thumbnail of its SVG/JPG from assets/img/, with the filename kept as a small caption underneath — no filename-only references.
